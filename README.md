@@ -26,8 +26,8 @@ Papers that are registered and presented at the conference will appear in the AP
 
 | File | Description |
 |---|---|
-| [`paper/Code_and_Play_APIET2027_Accepted_Manuscript.pdf`](paper/Code_and_Play_APIET2027_Accepted_Manuscript.pdf) | Author's accepted manuscript (not the final IEEE version) |
-| [`docs/APIET2027_Acceptance_Notification_PE337.pdf`](docs/APIET2027_Acceptance_Notification_PE337.pdf) | Official notification of acceptance from APIET 2027 |
+| [`Code_and_Play_APIET2027_Accepted_Manuscript.pdf`](Code_and_Play_APIET2027_Accepted_Manuscript.pdf) | Author's accepted manuscript (not the final IEEE version) |
+| [`APIET2027_Acceptance_Notification_PE337.pdf`](APIET2027_Acceptance_Notification_PE337.pdf) | Official notification of acceptance from APIET 2027 |
 
 ## 🧠 Summary
 
